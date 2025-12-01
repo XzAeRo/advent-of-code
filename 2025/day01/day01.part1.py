@@ -25,6 +25,10 @@ def get_input_as_array():
     with open("2025/day01/input") as f:
         return f.read().strip().split("\n")
 
+def get_example_input_as_array():
+    """Returns the example input as a list of strings, one per line."""
+    return example_input.strip().split("\n")
+
 def turn_dial(current_position: int, direction: str, steps: int) -> int:
     """Turns the dial using the direction provided and returns the new position.
 
