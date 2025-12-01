@@ -2,6 +2,10 @@
 
 ## Part 1
 
+### Solution
+
+At [day01.part1.py](day01.part1.py)
+
 ### Description
 
 The Elves have good news and bad news.
@@ -70,6 +74,12 @@ Analyze the rotations in your attached document. _What's the actual password to 
 Your puzzle input is available [here](input).
 
 ## Part 2
+
+### Solution
+
+At [day01.part2.py](day01.part2.py)
+
+### Description
 
 You're sure that's the right password, but the door won't open. You knock, but nobody answers. You build a snowman while you think.
 
